@@ -1,0 +1,6 @@
+{
+  "name": "Kavalambi AI",
+  "description": "Bilingual Swahili and English personal intelligence system with Hey Kavalambi wake-word listening, male voice responses, priority message and missed-call triage, deep reasoning, and approved reply drafting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
